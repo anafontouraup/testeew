@@ -1,0 +1,26 @@
+[
+  {
+    "titulo": "Apartamento Solar",
+    "preco": 420000,
+    "bairro": "Centro",
+    "quartos": 2,
+    "area_m2": 72,
+    "url": "https://invicta/imovel/1"
+  },
+  {
+    "titulo": "Casa Jardim",
+    "preco": 690000,
+    "bairro": "Batel",
+    "quartos": 3,
+    "area_m2": 130,
+    "url": "https://invicta/imovel/2"
+  },
+  {
+    "titulo": "Cobertura Horizonte",
+    "preco": 950000,
+    "bairro": "Água Verde",
+    "quartos": 4,
+    "area_m2": 190,
+    "url": "https://invicta/imovel/3"
+  }
+]
