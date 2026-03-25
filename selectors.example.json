@@ -1,0 +1,9 @@
+{
+  "card": ".property-card",
+  "titulo": ".property-title",
+  "preco": ".property-price",
+  "bairro": ".property-neighborhood",
+  "quartos": ".property-bedrooms",
+  "area": ".property-area",
+  "link": "a.property-link"
+}
